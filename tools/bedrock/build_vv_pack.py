@@ -40,8 +40,14 @@ NS = "minecraft"                       # vanilla identifiers are overridden in p
 TILT_DEG = 20.0                        # Bedrock orbital_offset_degrees (Aurora sunPathRotation, softened)
 SAMPLES = 193                          # time samples over one day (step 1/192 day = 7.5 min)
 BEDROCK_LIGHT_SCALE = 6.0              # Aurora HDR units -> Bedrock vanilla-scale illuminance (noon sun ~ 90)
-SKY_SAT = 0.85                         # sky colour saturation relative to the raw Rayleigh/Mie result
-TONEMAP = "aces"                       # Aurora TONEMAP option 1 (AgX, Aurora's default, is not offered by Bedrock)
+SKY_SAT = 1.0                          # sky colour saturation relative to the raw Rayleigh/Mie result
+SKY_DAY_BRIGHTNESS = 0.78              # cap of the sky colour value (v1.0.0 used 1.0: sky too bright and white)
+# v1.0.0 used "aces": in game the image was reported as far too bright and white. "generic" is Mojang's tuned
+# filmic curve, documented as keeping more saturation in bright areas. (AgX, Aurora's default, does not exist.)
+TONEMAP = "generic"
+GRADE_GAIN = 0.82                      # overall exposure trim (~ -0.3 EV)
+GRADE_CONTRAST = 1.10                  # multiplies each climate contrast (Aurora AgX look is contrasty)
+GRADE_SATURATION = 1.12                # multiplies each climate saturation (user reported washed-out colours)
 WATER_FMT, LIGHT_FMT, ATMOS_FMT, GRADE_FMT = "1.26.0", "1.26.0", "1.21.40", "1.21.90"
 
 
@@ -130,19 +136,19 @@ def hexc(c):
 # is assigned a climate; values are this pack's own choices.
 CLIMATES = {
     #            haze  white_bal  saturation  contrast  gain (rgb)          ambient colour   amb lux
-    "default":  (1.00, 6500, 1.00, 1.05, (1.00, 1.00, 1.00), (200, 214, 255), 0.030),
-    "cold":     (0.80, 7000, 0.96, 1.05, (0.99, 1.00, 1.02), (190, 210, 255), 0.030),
-    "coolish":  (0.90, 6800, 0.98, 1.05, (1.00, 1.00, 1.01), (195, 212, 255), 0.030),
-    "icy":      (0.75, 7200, 0.94, 1.08, (0.99, 1.00, 1.03), (190, 214, 255), 0.035),
-    "warmish":  (1.10, 6250, 1.02, 1.05, (1.01, 1.00, 0.99), (214, 210, 240), 0.030),
-    "hot":      (1.30, 6000, 1.03, 1.06, (1.02, 1.00, 0.97), (225, 210, 225), 0.030),
-    "desert":   (1.45, 5850, 1.00, 1.08, (1.03, 1.00, 0.96), (232, 214, 220), 0.035),
-    "mesa":     (1.40, 5750, 1.05, 1.08, (1.04, 0.99, 0.95), (236, 206, 210), 0.035),
-    "humid":    (1.60, 6400, 0.90, 1.02, (0.99, 1.01, 0.97), (196, 216, 214), 0.030),
-    "forest":   (1.25, 6400, 0.95, 1.04, (0.99, 1.01, 0.98), (198, 220, 212), 0.030),
-    "pale":     (1.50, 7000, 0.55, 1.00, (1.00, 1.00, 1.01), (210, 214, 220), 0.035),
-    "mushroom": (1.15, 6400, 1.10, 1.05, (1.01, 0.99, 1.01), (220, 205, 235), 0.030),
-    "lush":     (1.00, 6400, 1.08, 1.04, (0.99, 1.02, 0.99), (205, 235, 215), 0.040),
+    "default":  (1.00, 6500, 1.00, 1.05, (1.00, 1.00, 1.00), (200, 214, 255), 0.020),
+    "cold":     (0.80, 7000, 0.96, 1.05, (0.99, 1.00, 1.02), (190, 210, 255), 0.020),
+    "coolish":  (0.90, 6800, 0.98, 1.05, (1.00, 1.00, 1.01), (195, 212, 255), 0.020),
+    "icy":      (0.75, 7200, 0.94, 1.08, (0.99, 1.00, 1.03), (190, 214, 255), 0.022),
+    "warmish":  (1.10, 6250, 1.02, 1.05, (1.01, 1.00, 0.99), (214, 210, 240), 0.020),
+    "hot":      (1.30, 6000, 1.03, 1.06, (1.02, 1.00, 0.97), (225, 210, 225), 0.020),
+    "desert":   (1.45, 5850, 1.00, 1.08, (1.03, 1.00, 0.96), (232, 214, 220), 0.022),
+    "mesa":     (1.40, 5750, 1.05, 1.08, (1.04, 0.99, 0.95), (236, 206, 210), 0.022),
+    "humid":    (1.60, 6400, 0.90, 1.02, (0.99, 1.01, 0.97), (196, 216, 214), 0.020),
+    "forest":   (1.25, 6400, 0.95, 1.04, (0.99, 1.01, 0.98), (198, 220, 212), 0.020),
+    "pale":     (1.50, 7000, 0.55, 1.00, (1.00, 1.00, 1.01), (210, 214, 220), 0.022),
+    "mushroom": (1.15, 6400, 1.10, 1.05, (1.01, 0.99, 1.01), (220, 205, 235), 0.020),
+    "lush":     (1.00, 6400, 1.08, 1.04, (0.99, 1.02, 0.99), (205, 235, 215), 0.026),
 }
 FILE_CLIMATE = {
     "default": "default", "global": "default", "atmospherics": "default", "color_grading": "default",
@@ -210,7 +216,8 @@ def build_lighting(data, opts, ident, climate, keys):
             "emissive": {"desaturation": 0.05},
             # Aurora MIN_LIGHT (cave ambient floor, default 0.6) -> lux; climate tints the colour
             "ambient": {"illuminance": round(amb_lux * min_light / 0.6, 4), "color": hexc(amb_col)},
-            "sky": {"intensity": round(min(1.0, max(0.1, opts["SKY_LIGHT"])), 3)},
+            # 0.85 x Aurora SKY_LIGHT: v1.0.0 (1.0) was reported as far too bright
+            "sky": {"intensity": round(min(1.0, max(0.1, 0.85 * opts["SKY_LIGHT"])), 3)},
         },
     }
 
@@ -251,20 +258,22 @@ def build_atmosphere(data, opts, ident, climate, keys):
     zen, hor, glow = data[2], data[3], data[4]
     lz = [lum(zen[i, :3]) for i in range(SAMPLES)]
     lo, hi = min(lz), max(lz)
-    zc, hc, mie, mmie, glare = [], [], [], [], []
+    zc, hc, mie, mmie, glare, ray = [], [], [], [], [], []
     morning_fog = opts["VL_MORNING_FOG"]
     for i in keys:
         sun_h = float(data[0, i, 3])
         moon_h = float(data[1, i, 3])
-        b = sky_brightness(lz[i], lo, hi)
+        b = sky_brightness(lz[i], lo, hi) * SKY_DAY_BRIGHTNESS
         zc.append((i, rgb255(zen[i, :3], b, SKY_SAT)))
         h = hor[i, :3] * 0.65 + glow[i, :3] * 0.35 * (lum(hor[i, :3]) / max(lum(glow[i, :3]), 1e-9))
         hb = sky_brightness(lum(hor[i, :3]), min(lum(hor[j, :3]) for j in range(SAMPLES)),
                             max(lum(hor[j, :3]) for j in range(SAMPLES)))
-        hc.append((i, rgb255(h, min(1.0, hb + 0.08), SKY_SAT)))
+        hc.append((i, rgb255(h, min(1.0, hb + 0.08) * SKY_DAY_BRIGHTNESS, SKY_SAT)))
         # Aurora composite1: mie *= 1 + VL_MORNING_FOG * 3 * exp(-h^2 * 40)  (low-sun haze boost)
         boost = 1.0 + morning_fog * 3.0 * math.exp(-sun_h * sun_h * 40.0)
-        mie.append((i, round(0.25 * haze * boost * opts["FOG_DENSITY"] * (1.0 if sun_h > -0.1 else 0.0), 4)))
+        # only the low-sun part of the boost: no white Mie haze at noon (v1.0.0 had 0.25 at noon)
+        mie.append((i, round(0.25 * haze * (boost - 1.0) * opts["FOG_DENSITY"] * (1.0 if sun_h > -0.1 else 0.0), 4)))
+        ray.append((i, round((10.0 if sun_h > 0.05 else 5.0 + 5.0 * max(0.0, sun_h + 0.15) / 0.2) * opts["FOG_DENSITY"], 3)))
         mboost = 1.0 + morning_fog * 3.0 * math.exp(-moon_h * moon_h * 40.0)
         mmie.append((i, round(0.12 * haze * mboost * (1.0 if moon_h > -0.1 else 0.0), 4)))
         glare.append((i, round(0.07 * math.exp(-sun_h * sun_h * 40.0) * (1.0 if sun_h > -0.1 else 0.0), 4)))
@@ -273,8 +282,9 @@ def build_atmosphere(data, opts, ident, climate, keys):
         "minecraft:atmosphere_settings": {
             "description": {"identifier": ident},
             "horizon_blend_stops": {"min": 0.0, "start": round(0.42 / haze, 3), "mie_start": 0.65, "max": 0.25},
-            # Aurora's Rayleigh coefficients do not change over the day: constant strength
-            "rayleigh_strength": round(6.0 * opts["FOG_DENSITY"], 3),
+            # v1.0.0 used a constant 6 (too little blue: white, washed-out sky). Full strength while the sun is up,
+            # half at night.
+            "rayleigh_strength": kf(ray),
             "sun_mie_strength": kf(mie),
             "moon_mie_strength": kf(mmie),
             "sun_glare_shape": kf(glare),
@@ -321,11 +331,11 @@ def build_grading(opts, ident, climate):
             "description": {"identifier": ident},
             "color_grading": {
                 "midtones": {
-                    "contrast": [round(c, 3)] * 3,
-                    "gain": [round(g * 2.0 ** opts["EXPOSURE"], 3) for g in gain],
+                    "contrast": [round(c * GRADE_CONTRAST, 3)] * 3,
+                    "gain": [round(g * GRADE_GAIN * 2.0 ** opts["EXPOSURE"], 3) for g in gain],
                     "gamma": [2.2, 2.2, 2.2],
                     "offset": [0.0, 0.0, 0.0],
-                    "saturation": [round(s, 3)] * 3,
+                    "saturation": [round(min(10.0, s * GRADE_SATURATION), 3)] * 3,
                 },
                 "temperature": {"enabled": True, "temperature": float(round(temp)), "type": "white_balance"},
             },
@@ -338,31 +348,33 @@ def build_water(opts, ident):
     # Aurora lib/waves.glsl: wavelength 11.35 m shrinking by 0.71 per wave, deep-water dispersion
     # (phase speed ~ sqrt(lambda) -> speed scale sqrt(0.71) per octave), directions spread +-60 deg
     # around the wind with a golden-ratio sequence (~74 deg step).
-    octaves = {0.0: 4, 1.0: 6, 2.0: 9, 3.0: 12}[opts["WATER_QUALITY"]] * 2
+    octaves = {0.0: 4, 1.0: 6, 2.0: 9, 3.0: 12}[opts["WATER_QUALITY"]] + 4
     return {
         "format_version": WATER_FMT,
         "minecraft:water_settings": {
             "description": {"identifier": ident},
             # Aurora WATER_ABSORPTION r/g/b = 0.36/0.07/0.045 per block (clear, blue-green water)
-            "particle_concentrations": {"chlorophyll": 0.4, "suspended_sediment": 0.6 * opts["WATER_TURBIDITY"],
-                                        "cdom": 0.3},
+            # v1.0.0 (0.4 / 0.6 / 0.3) was reported as far too blue; Aurora's water reads teal-green
+            "particle_concentrations": {"chlorophyll": 1.2, "suspended_sediment": round(1.5 * opts["WATER_TURBIDITY"], 3),
+                                        "cdom": 0.8},
             "waves": {
                 "enabled": opts["WATER_WAVE_HEIGHT"] > 0.0,
-                "depth": round(min(3.0, 0.9 * opts["WATER_WAVE_HEIGHT"]), 3),
-                "direction_increment": 74.0,
-                "frequency": round(1.0 / 11.35 * 4.0, 4),
-                "frequency_scaling": round(1.0 / 0.71, 4),
+                "depth": round(min(3.0, 0.5 * opts["WATER_WAVE_HEIGHT"]), 3),
+                "direction_increment": 74.0,     # Aurora's golden-ratio spread around the wind
+                "frequency": 0.9,
+                "frequency_scaling": 1.18,       # gentle: few fine octaves, no "normal map" look
                 "mix": 0.25,
                 "octaves": octaves,
-                "pull": 0.3,
-                "sampleWidth": 0.5,
-                "shape": 2.0,            # exp(sin - 1) crest profile: sharper than a sine
-                "speed": round(1.2 * opts["WATER_WAVE_SPEED"], 3),
-                "speed_scaling": round(math.sqrt(0.71), 4),
+                "pull": 0.25,
+                "sampleWidth": 0.9,              # smoother waves (v1.0.0: 0.5, chaotic)
+                "shape": 1.6,                    # exp(sin - 1) crest profile: a little sharper than a sine
+                "speed": round(2.2 * opts["WATER_WAVE_SPEED"], 3),
+                "speed_scaling": 1.04,           # v1.0.0 slowed every octave (0.84): water looked frozen
             },
             "caustics": {"enabled": True, "frame_length": 0.06,
                          "power": int(max(1, min(6, round(2 * opts["CAUSTICS_STRENGTH"])))), "scale": 0.6},
-            "biome_water_color_contribution": round(opts["WATER_VANILLA_TINT"], 3),
+            # v1.0.0 used 0.35: mixes the vivid vanilla biome blue into the water, far too blue
+            "biome_water_color_contribution": round(0.3 * opts["WATER_VANILLA_TINT"], 3),
         },
     }
 
@@ -386,18 +398,20 @@ def build_default_fog(opts):
             "volumetric": {
                 "density": {
                     # Aurora composite1: hDensity = exp(-(y - 63) * 0.008) -> densest at sea level
-                    "air": {"max_density": round(0.04 * fd * opts["VL_DENSITY"], 4), "zero_density_height": 260.0,
+                    "air": {"max_density": round(0.06 * fd * opts["VL_DENSITY"], 4), "zero_density_height": 220.0,
                             "max_density_height": 63.0},
                     "weather": {"max_density": round(0.12 * fd, 4), "zero_density_height": 260.0,
                                 "max_density_height": 63.0},
                     "water": {"max_density": 0.3, "uniform": True},
                 },
                 "media_coefficients": {
-                    "air": {"scattering": [0.05, 0.055, 0.065], "absorption": [0.0, 0.0, 0.0]},
+                    "air": {"scattering": [0.05, 0.055, 0.065], "absorption": [0.004, 0.004, 0.004]},
                     "water": {"scattering": ws, "absorption": [round(x, 4) for x in a]},
                 },
                 # Aurora VL_MIE_G for air; underwater phase mix(HG 0.82, HG 0.3, 0.3) has mean g 0.66
-                "henyey_greenstein_g": {"air": {"henyey_greenstein_g": round(opts["VL_MIE_G"], 3)},
+                # Aurora composite1 mixes Rayleigh (~28 %) with Mie g = VL_MIE_G (~72 %): effective g = 0.72 * 0.76 = 0.55.
+                # v1.0.0 used 0.76 directly, which only shows shafts when looking almost straight at the sun.
+                "henyey_greenstein_g": {"air": {"henyey_greenstein_g": round(0.72 * opts["VL_MIE_G"], 3)},
                                         "water": {"henyey_greenstein_g": 0.66}},
             },
         },
@@ -471,6 +485,11 @@ def main():
         count += 1
 
     write(os.path.join(a.out, "fogs", "default_fog_setting.json"), build_default_fog(opts))
+    # Data-default fog layer (Fog in Resource Packs: "Data Default"). 34 vanilla biomes, plains and forest among
+    # them, have no volumetric settings of their own and fall through to this layer; without it they used the
+    # engine's built-in values and Aurora's light shafts never appeared (in-game report, v1.0.0).
+    write(os.path.join(a.out, "biomes_client.json"),
+          {"biomes": {"default": {"fog_identifier": "minecraft:fog_default"}}})
     write(os.path.join(a.out, "local_lighting", "local_lighting.json"), build_local_lighting(opts))
     shadows, pbr = build_misc()
     write(os.path.join(a.out, "shadows", "global.json"), shadows)

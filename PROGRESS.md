@@ -60,7 +60,8 @@ for the whole pack.
 | Fog (water and weather volumetrics, HG g), local light colours (3000 K), soft shadows, PBR fallback | ✅ static | 49 vanilla biome fogs keep their own *air* volumetrics |
 | Nether / End lighting and atmosphere | 🧪 | undocumented engine behaviour; needs in-game tuning |
 | 84 texture sets (MERS + DirectX normal) converted from the LabPBR pack | ✅ static | grass side not converted; F0, AO channel and POM have no Bedrock equivalent |
-| `.mcpack` ×2 + `.mcaddon` | ✅ | in-game import PENDING |
+| `.mcpack` ×2 + `.mcaddon` | ✅ | v1.0.0 imported and run by the user |
+| v1.0.1 fixes from the first in-game report (water colour/motion, over-bright washed-out image, missing shafts) | ⚠️ | re-test PENDING |
 
 ## Tooling and documentation
 

@@ -5,23 +5,23 @@
       "identifier": "minecraft:default_water"
     },
     "particle_concentrations": {
-      "chlorophyll": 0.4,
-      "suspended_sediment": 0.6,
-      "cdom": 0.3
+      "chlorophyll": 1.2,
+      "suspended_sediment": 1.5,
+      "cdom": 0.8
     },
     "waves": {
       "enabled": true,
-      "depth": 0.9,
+      "depth": 0.5,
       "direction_increment": 74.0,
-      "frequency": 0.3524,
-      "frequency_scaling": 1.4085,
+      "frequency": 0.9,
+      "frequency_scaling": 1.18,
       "mix": 0.25,
-      "octaves": 12,
-      "pull": 0.3,
-      "sampleWidth": 0.5,
-      "shape": 2.0,
-      "speed": 1.2,
-      "speed_scaling": 0.8426
+      "octaves": 10,
+      "pull": 0.25,
+      "sampleWidth": 0.9,
+      "shape": 1.6,
+      "speed": 2.2,
+      "speed_scaling": 1.04
     },
     "caustics": {
       "enabled": true,
@@ -29,6 +29,6 @@
       "power": 2,
       "scale": 0.6
     },
-    "biome_water_color_contribution": 0.35
+    "biome_water_color_contribution": 0.105
   }
 }

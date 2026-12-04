@@ -7,14 +7,14 @@
     "color_grading": {
       "midtones": {
         "contrast": [
-          1.0,
-          1.0,
-          1.0
+          1.1,
+          1.1,
+          1.1
         ],
         "gain": [
-          1.0,
-          1.0,
-          1.01
+          0.82,
+          0.82,
+          0.828
         ],
         "gamma": [
           2.2,
@@ -27,9 +27,9 @@
           0.0
         ],
         "saturation": [
-          0.55,
-          0.55,
-          0.55
+          0.616,
+          0.616,
+          0.616
         ]
       },
       "temperature": {
@@ -39,7 +39,7 @@
       }
     },
     "tone_mapping": {
-      "operator": "aces"
+      "operator": "generic"
     }
   }
 }

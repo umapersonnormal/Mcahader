@@ -30,8 +30,9 @@ The whole pack has been compiled, statically checked and offline-rendered, but *
 - Bedrock cannot run this GLSL shaderpack. The Bedrock packs only configure Mojang's Vibrant Visuals renderer;
   see documentation/BEDROCK.md for the full mapping and its gaps.
 - Not tested inside Bedrock. Nether/End settings are experimental.
-- Air volumetric fog in 49 vanilla biomes keeps the vanilla values; overriding them would also replace each
-  biome's distance-fog colours.
+- Air volumetric fog in the 55 vanilla biomes that define their own keeps the vanilla values; overriding them would
+  also replace each biome's distance-fog colours. The other 34 (plains, forest, ocean, river...) use the pack's fog
+  through `biomes_client.json` since v1.0.1.
 - If Mojang adds new per-biome VV configs, biomes using them keep vanilla values until the pack is regenerated
   with an updated `tests/bedrock/vanilla_vv_identifiers.json`.
 

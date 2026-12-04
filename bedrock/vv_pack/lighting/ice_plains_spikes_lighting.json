@@ -813,11 +813,11 @@
       "desaturation": 0.05
     },
     "ambient": {
-      "illuminance": 0.035,
+      "illuminance": 0.022,
       "color": "#BED6FF"
     },
     "sky": {
-      "intensity": 1.0
+      "intensity": 0.85
     }
   }
 }

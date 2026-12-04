@@ -7,7 +7,7 @@
     "vanilla_configs_overridden": 47,
     "biome_references_covered": 40,
     "tone_mapping": [
-      "aces"
+      "generic"
     ],
     "texture_sets": 84
   }

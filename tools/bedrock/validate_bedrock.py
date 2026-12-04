@@ -266,7 +266,7 @@ def check_vv():
     n = 0
     for dp, _, fns in os.walk(VV):
         for fn in sorted(fns):
-            if not fn.endswith(".json") or fn == "manifest.json":
+            if not fn.endswith(".json") or fn in ("manifest.json", "biomes_client.json"):
                 continue
             path = os.path.join(dp, fn)
             d = load_json(path)
@@ -338,6 +338,17 @@ def check_vv():
         err(f"vanilla biomes reference {i} ({k}) but the pack does not define it")
     if not os.path.exists(os.path.join(VV, "fogs", "default_fog_setting.json")):
         err("fogs/default_fog_setting.json missing")
+    bc = os.path.join(VV, "biomes_client.json")
+    if not os.path.exists(bc):
+        err("biomes_client.json missing: biomes without their own volumetric fog would ignore the pack's fog")
+    else:
+        d = load_json(bc)
+        dflt = (d or {}).get("biomes", {}).get("default", {})
+        if set((d or {}).get("biomes", {})) != {"default"}:
+            err("biomes_client.json must only set the 'default' entry (other entries would override vanilla biomes)")
+        fid = dflt.get("fog_identifier")
+        if fid not in defined.get("fogs", {}):
+            err(f"biomes_client.json default fog {fid!r} is not defined by the pack")
     stats["vv_json_files"] = n
     stats["vanilla_configs_overridden"] = len(vanilla["files"])
     stats["biome_references_covered"] = sum(len(v) for v in vanilla["biome_references"].values()) - len(missing)

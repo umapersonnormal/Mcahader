@@ -188,7 +188,19 @@ the community pack Vanilla RTX, whose hand-made normal maps were tested in game.
 (stonebrick, brick, iron_block), green correlates −0.91 to −0.96 with the OpenGL expectation, and red +0.81 to
 +0.99 with −∂h/∂x.
 
-**Not tested: anything inside Bedrock.** That covers:
+**First in-game report (v1.0.0, Bedrock, Vibrant Visuals, from the user):**
+
+| Symptom | Cause found in the generated data | Fix in v1.0.1 |
+|---|---|---|
+| Water far too blue | low particle concentrations, plus 35 % of the vivid vanilla biome water colour mixed in | chlorophyll 1.2, sediment 1.5, CDOM 0.8; biome colour 10.5 % |
+| Water barely moves and looks like a static normal map | Aurora's world-space wavelengths copied literally: 3-block swells, a 44× finer octave stack, every octave slower (0.84) | frequency 0.9, ×1.18 per octave, 10 octaves, speed 2.2, ×1.04 per octave, smoother `sampleWidth` 0.9 |
+| Image far too bright and white, colours not saturated | ACES operator, constant Rayleigh 6 (less blue), Mie haze at noon, sky colours at full value, sky light 1.0 | `generic` operator, gain 0.82, contrast ×1.10, saturation ×1.12, Rayleigh 10 by day, no Mie at noon, sky colours ×0.78, sky light 0.85 |
+| No light shafts | 34 vanilla biomes (plains, forest, ocean, river…) have no volumetric fog of their own, and the pack's default fog was never activated; air phase g 0.76 is too forward-peaked | `biomes_client.json` default → `minecraft:fog_default`; density 0.06; g 0.55 (Aurora's effective Rayleigh+Mie g) |
+
+v1.0.1 passes the same static validation, which now also checks `biomes_client.json`. **Re-test in game is
+PENDING.** The fixes target the reported symptoms but are not yet confirmed visually.
+
+**Not tested: anything else inside Bedrock.** That covers:
 - pack import;
 - `CONTENT_ERROR` lines in the content log;
 - how the sky, water, fog, Nether and End look;
