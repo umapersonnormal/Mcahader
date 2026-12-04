@@ -14,6 +14,7 @@ replace in-game testing (real terrain meshes, Iris buffer management, Sodium, re
 
 Usage:  xvfb-run -a python3 tests/offline_render.py [scene ...]      -> tests/renders/<scene>.png
 """
+import json
 import math
 import os
 import re
@@ -461,8 +462,17 @@ def render(name, frame, renderer, frames=10):
     OUT.mkdir(parents=True, exist_ok=True)
     Image.fromarray(img).save(OUT / f"{name}.png")
     hdr = np.frombuffer(buf["colortex0"].read(), dtype="f4").reshape(H, W, 4)
-    print(f"  {name:22s} mean8bit={img.mean():6.1f}  hdr_mean={hdr[..., :3].mean():.3f}  "
-          f"nan={int(np.isnan(hdr).sum())}  exposure_log={float(np.frombuffer(history.read(), dtype='f4').reshape(H, W, 4)[H // 2, W // 2, 3]):.2f}")
+    m = {"mean8bit": round(float(img.mean()), 1), "hdr_mean": round(float(hdr[..., :3].mean()), 3),
+         "nan": int(np.isnan(hdr).sum()), "inf": int(np.isinf(hdr).sum()),
+         "exposure_log": round(float(np.frombuffer(history.read(), dtype='f4').reshape(H, W, 4)[H // 2, W // 2, 3]), 2)}
+    print(f"  {name:22s} mean8bit={m['mean8bit']:6.1f}  hdr_mean={m['hdr_mean']:.3f}  "
+          f"nan={m['nan']}  inf={m['inf']}  exposure_log={m['exposure_log']:.2f}")
+    # persist per-scene metrics (merged, so scenes can be rendered in separate processes)
+    mpath = ROOT / "tests" / "results" / "offline_render_metrics.json"
+    mpath.parent.mkdir(parents=True, exist_ok=True)
+    allm = json.loads(mpath.read_text()) if mpath.exists() else {}
+    allm[name] = m
+    mpath.write_text(json.dumps(allm, indent=2, sort_keys=True))
     return img
 
 

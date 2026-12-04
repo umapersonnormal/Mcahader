@@ -296,6 +296,75 @@ class MesaCompiler:
             return False, str(e)
 
 
+# --------------------------------------------------------------------------------------------- option effect
+IRIS_CONSTS = {"shadowMapResolution", "shadowDistance", "shadowDistanceRenderMul", "shadowIntervalSize",
+               "sunPathRotation", "shadowHardwareFiltering", "noiseTextureResolution"}
+
+
+def preprocess(src, stage):
+    with tempfile.NamedTemporaryFile("w", suffix="." + stage, delete=False) as fh:
+        fh.write(src)
+        name = fh.name
+    try:
+        r = subprocess.run(["glslangValidator", "-E", "-S", stage, name], capture_output=True, text=True)
+        # drop blank lines / #line markers so only real code is compared
+        return "\n".join(l for l in r.stdout.splitlines() if l.strip() and not l.startswith("#line"))
+    finally:
+        os.unlink(name)
+
+
+def option_effect_checks(opts, props_text, settings_text, base_configs, errors):
+    """Every menu option must change the compiled code of at least one program (or be consumed by Iris /
+    shaders.properties). An option is flipped to another allowed value on top of each base configuration and
+    the preprocessed sources of all programs are compared."""
+    files = sorted(list(SHADERS.glob("*.fsh")) + list(SHADERS.glob("*.vsh")))
+    cache = {}
+
+    def pp_all(cfg_key, cfg):
+        if cfg_key not in cache:
+            st = apply_options(settings_text, cfg)
+            cache[cfg_key] = {f: preprocess(build_source(f, st), "vert" if f.suffix == ".vsh" else "frag")
+                              for f in files}
+        return cache[cfg_key]
+
+    report = {}
+    for name, o in sorted(opts.items()):
+        if o["kind"] == "const":
+            used = name in IRIS_CONSTS or any(name in f.read_text() for f in files)
+            report[name] = "iris-const" if name in IRIS_CONSTS else ("used" if used else "UNUSED")
+            if not used:
+                errors.append(f"option {name} has no effect (const not read by Iris and not used in code)")
+            continue
+        if re.search(r"#\s*(if|ifdef|ifndef|elif)[^\n]*\b%s\b" % re.escape(name), props_text):
+            report[name] = "shaders.properties"
+            continue
+        if o["kind"] == "bool":
+            alt = not o["default"]
+        else:
+            alt = next(v for v in o["values"] if v != o["default"])
+        found = False
+        for bname, bcfg in base_configs.items():
+            base = pp_all(bname, bcfg)
+            flipped_cfg = dict(bcfg)
+            cur = bcfg.get(name, o["default"])
+            if o["kind"] == "bool":
+                flipped_cfg[name] = not cur
+            else:
+                flipped_cfg[name] = alt if str(cur) != str(alt) else o["default"]
+            st = apply_options(settings_text, flipped_cfg)
+            for f in files:
+                if preprocess(build_source(f, st), "vert" if f.suffix == ".vsh" else "frag") != base[f]:
+                    report[name] = f"changes {f.name} ({bname})"
+                    found = True
+                    break
+            if found:
+                break
+        if not found:
+            report[name] = "UNUSED"
+            errors.append(f"option {name} has no effect: flipping it changes no program's preprocessed code")
+    return report
+
+
 def number_lines(src):
     return "\n".join(f"{i:5d}  {l}" for i, l in enumerate(src.splitlines(), 1))
 
@@ -320,6 +389,12 @@ def main():
     for tm in ("1", "2", "3"):
         configs[f"tonemap_{tm}"] = {"TONEMAP": tm}
     configs["clouds_planar"] = {"CLOUDS": "1"}
+
+    print("  checking that every option changes compiled code ...")
+    effect = option_effect_checks(opts, (SHADERS / "shaders.properties").read_text(), settings_text,
+                                  {"defaults": {}, "all_on": configs["all_on"]}, errors)
+    n_unused = sum(1 for v in effect.values() if v == "UNUSED")
+    print(f"  option effect: {len(effect) - n_unused}/{len(effect)} options verified to change code or Iris state")
 
     mesa = None
     if os.environ.get("DISPLAY"):
@@ -360,6 +435,7 @@ def main():
         status = "ok" if all(all(v for v in e.values()) for e in res.values()) else "FAIL"
         print(f"  {cname:18s} {len(res)} programs  {status}")
 
+    summary["option_effect"] = effect
     summary["errors"] = errors
     summary["warnings"] = warnings
     summary["checks_total"] = total

@@ -1,0 +1,86 @@
+{
+  "afternoon_forest": {
+    "exposure_log": -1.93,
+    "hdr_mean": 0.554,
+    "inf": 0,
+    "mean8bit": 92.0,
+    "nan": 0
+  },
+  "dbg_norefl": {
+    "exposure_log": -0.74,
+    "hdr_mean": 0.647,
+    "inf": 0,
+    "mean8bit": 109.5,
+    "nan": 0
+  },
+  "dbg_norefr": {
+    "exposure_log": -0.8,
+    "hdr_mean": 0.64,
+    "inf": 0,
+    "mean8bit": 110.4,
+    "nan": 0
+  },
+  "dbg_nossr_opaque": {
+    "exposure_log": -0.75,
+    "hdr_mean": 0.642,
+    "inf": 0,
+    "mean8bit": 109.4,
+    "nan": 0
+  },
+  "night_moon": {
+    "exposure_log": -8.89,
+    "hdr_mean": 0.002,
+    "inf": 0,
+    "mean8bit": 33.0,
+    "nan": 0
+  },
+  "noon_lake": {
+    "exposure_log": -0.75,
+    "hdr_mean": 0.644,
+    "inf": 0,
+    "mean8bit": 109.5,
+    "nan": 0
+  },
+  "noon_lake_LOW": {
+    "exposure_log": -0.89,
+    "hdr_mean": 0.568,
+    "inf": 0,
+    "mean8bit": 110.4,
+    "nan": 0
+  },
+  "noon_lake_ULTRA": {
+    "exposure_log": -0.68,
+    "hdr_mean": 0.683,
+    "inf": 0,
+    "mean8bit": 110.3,
+    "nan": 0
+  },
+  "rain": {
+    "exposure_log": -2.48,
+    "hdr_mean": 0.179,
+    "inf": 0,
+    "mean8bit": 110.8,
+    "nan": 0
+  },
+  "sunset_godrays": {
+    "exposure_log": -0.93,
+    "hdr_mean": 0.693,
+    "inf": 0,
+    "mean8bit": 85.9,
+    "nan": 0
+  },
+  "sunset_water": {
+    "exposure_log": -0.71,
+    "hdr_mean": 1.341,
+    "inf": 0,
+    "mean8bit": 97.0,
+    "nan": 0
+  },
+  "underwater": {
+    "exposure_log": -1.44,
+    "hdr_mean": 0.435,
+    "inf": 0,
+    "mean8bit": 100.5,
+    "nan": 0
+  }
+}
