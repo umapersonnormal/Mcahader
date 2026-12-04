@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Aurora Realism - Vibrant Visuals",
+    "description": "Aurora Realism lighting, sky, water and fog for Vibrant Visuals",
+    "uuid": "90449da7-cb0e-5e79-99c9-38e2acbe47a3",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "Vibrant Visuals configuration generated from the Aurora Realism shaderpack",
+      "type": "resources",
+      "uuid": "56ad5f19-c4ce-56be-9f95-23e9d8768774",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ],
+  "metadata": {
+    "authors": [
+      "Aurora Realism contributors"
+    ],
+    "license": "MIT (JSON/code), CC BY 4.0 (textures)"
+  }
+}

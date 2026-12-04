@@ -1,0 +1,47 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:lighting_settings": {
+    "description": {
+      "identifier": "minecraft:nether_lighting"
+    },
+    "directional_lights": {
+      "orbital": {
+        "sun": {
+          "illuminance": 18.0,
+          "color": [
+            255,
+            150,
+            96
+          ]
+        },
+        "moon": {
+          "illuminance": 18.0,
+          "color": [
+            255,
+            150,
+            96
+          ]
+        },
+        "orbital_offset_degrees": 20.0
+      },
+      "flash": {
+        "illuminance": 6.0,
+        "color": [
+          196,
+          150,
+          255
+        ]
+      }
+    },
+    "emissive": {
+      "desaturation": 0.05
+    },
+    "ambient": {
+      "illuminance": 0.55,
+      "color": "#FF9A6A"
+    },
+    "sky": {
+      "intensity": 0.5
+    }
+  }
+}

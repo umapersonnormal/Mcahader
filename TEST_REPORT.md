@@ -165,7 +165,37 @@ Every texture is generated procedurally (`tools/gen_textures.py`); none is copie
 | `AuroraRealism_Fabric_1.21.11.zip` | 78 | `shaders/` at zip root, required files present, **every `#include` resolves inside the zip**, CRC OK |
 | `AuroraRealism_PBR_1.21.11.zip` | 245 | `pack.mcmeta` and `pack.png` at root, `texture.properties` declares LabPBR 1.3, every texture has `_n`/`_s`, CRC OK |
 
-## 6. In-game runtime tests — ⏳ PENDING (require Windows 11 + Minecraft 1.21.11)
+## 6. Bedrock Edition packs — `tools/bedrock/validate_bedrock.py`  ✅ PASSED (static only)
+
+Bedrock cannot load GLSL. The Bedrock deliverables are Vibrant Visuals resource packs generated from this shader
+(documentation/BEDROCK.md). What was checked, with the rules taken from Microsoft's Creator docs:
+
+| Check | Result |
+|---|---|
+| Manifests: format 2, valid and unique UUIDs, `min_engine_version` ≥ 1.21.120, `pbr` capability, square icon | ✅ |
+| 51 VV JSON files: strict JSON, allowed keys, documented value ranges, keyframe times in [0, 1] | ✅ |
+| Documented non-blendable values agree in every file (orbital offset, tone-mapping operator) | ✅ |
+| All 47 vanilla VV config paths overridden with the same identifier; all 40 identifiers referenced by vanilla client biomes defined | ✅ |
+| 84 texture sets: colour present; normal/heightmap and MER/MERS exclusive; images in the same folder; channel counts; equal sizes; no texel both metal and SSS; unit normals; name exists in vanilla Bedrock (bedrock-samples @ 15701fa) | ✅ |
+| Negative test: 6 injected faults (missing capability, keyframe time 1.5, 40 wave octaves, mixed tone mappers, changed identifier, normal + heightmap) | ✅ all 6 reported |
+| `.mcpack` ×2 and `.mcaddon`: manifest and icon at the pack root, one folder per pack in the add-on, CRC OK | ✅ |
+
+The sun, moon and sky keyframes were produced by **executing** `lib/atmosphere.glsl` on Mesa for 193 times of
+day (`tests/results/bedrock_sky_bake.json`, preview `documentation/bedrock_keyframes.png`).
+
+The Bedrock normal-map convention (DirectX, green = Y down) is not documented by Microsoft. It was measured from
+the community pack Vanilla RTX, whose hand-made normal maps were tested in game. Against the matching heightmaps
+(stonebrick, brick, iron_block), green correlates −0.91 to −0.96 with the OpenGL expectation, and red +0.81 to
++0.99 with −∂h/∂x.
+
+**Not tested: anything inside Bedrock.** That covers:
+- pack import;
+- `CONTENT_ERROR` lines in the content log;
+- how the sky, water, fog, Nether and End look;
+- normal-map orientation in game;
+- performance.
+
+## 7. In-game runtime tests — ⏳ PENDING (require Windows 11 + Minecraft 1.21.11)
 
 These need the user's machine. Please report results with GPU, driver version, Iris version and the profile used.
 
@@ -184,3 +214,6 @@ These need the user's machine. Please report results with GPU, driver version, I
 | 11 | Frame time on GeForce MX350 2 GB for each profile (VRAM use at ULTRA 4096 shadow map) | PENDING |
 | 12 | DOF / motion blur / chromatic aberration visuals (compile-tested only) | PENDING |
 | 13 | Resource pack accepted by 1.21.11 without the "incompatible" warning (format 75) | PENDING |
+| 14 | Bedrock: `.mcaddon` imports both packs; no `CONTENT_ERROR` in the content log with Vibrant Visuals on | PENDING |
+| 15 | Bedrock: sky/sun/moon over a full day; cold, desert, swamp and pale garden biomes; Nether and End (experimental) | PENDING |
+| 16 | Bedrock: texture-set normals not inverted; water waves, caustics, underwater fog and shafts | PENDING |

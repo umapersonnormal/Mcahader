@@ -82,3 +82,24 @@ development, it is marked *(from memory, to verify)*. The build container had on
 - Reinhard et al. 2002, with Jodie's luminance/RGB blend variant.
 - Blackbody colour temperature: Tanner Helland's curve fit of blackbody RGB, 2012 ("How to Convert Temperature
   (K) to RGB"); the coefficients are in `lib/common.glsl` *(from memory, to verify)*.
+
+## Bedrock Edition (Vibrant Visuals)
+
+- Microsoft, Minecraft Creator documentation (source: https://github.com/MicrosoftDocs/minecraft-creator):
+  - Vibrant Visuals Resource Packs (manifest `pbr` capability, `min_engine_version`);
+  - Light Sources (`lighting/global.json`, `local_lighting`, `pbr/global.json`);
+  - Atmospheric Effects;
+  - Color Grading and Tone Mapping;
+  - Water Effects;
+  - Volumetric Fog and Light Shafts, and Fog in Resource Packs (`henyey_greenstein_g`, fog stack);
+  - Shadows;
+  - Subsurface Scattering;
+  - Biome Customization (vanilla per-biome precedence since 1.21.90, non-blendable values);
+  - Key Frame JSON Syntax;
+  - Texture Set JSON (layers, invalid-texture-set rules).
+- Mojang, bedrock-samples (https://github.com/Mojang/bedrock-samples) @ 15701fa9c13923f12662984c32c124327e40e3d3.
+  Only **names** were used: VV config paths, their identifiers, client-biome references and block texture
+  paths (`tests/bedrock/*`). No values or files were copied (the repository is "all rights reserved").
+- CubeIR, Vanilla RTX (https://github.com/CubeIR/Vanilla-RTX). Its heightmaps and hand-made normal maps were
+  analysed locally to measure the Bedrock normal-map convention (DirectX). None of its files are included.
+- Tanner Helland, blackbody RGB fit: the same curve as `lib/common.glsl`, used for block-light colour.

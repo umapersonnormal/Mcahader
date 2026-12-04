@@ -25,6 +25,16 @@ The whole pack has been compiled, statically checked and offline-rendered, but *
 | Resource pack coverage | 80 common materials, not every block. Blocks without maps use the shader's defaults. | Extend `tools/gen_textures.py`. |
 | Resource pack textures | Original procedural 64×64 textures. They are deliberately not copies of vanilla art, so blocks look different from vanilla. | Remove the PBR pack to keep vanilla albedo. |
 
+## Bedrock Edition
+
+- Bedrock cannot run this GLSL shaderpack. The Bedrock packs only configure Mojang's Vibrant Visuals renderer;
+  see documentation/BEDROCK.md for the full mapping and its gaps.
+- Not tested inside Bedrock. Nether/End settings are experimental.
+- Air volumetric fog in 49 vanilla biomes keeps the vanilla values; overriding them would also replace each
+  biome's distance-fog colours.
+- If Mojang adds new per-biome VV configs, biomes using them keep vanilla values until the pack is regenerated
+  with an updated `tests/bedrock/vanilla_vv_identifiers.json`.
+
 ## Test-harness limitations (not pack bugs)
 
 - The offline harness ray-casts a synthetic world in NumPy. It does not run the gbuffers or shadow

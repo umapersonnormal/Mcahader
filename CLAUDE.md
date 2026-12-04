@@ -75,6 +75,18 @@ This rebuilds both zips into `dist/` and verifies their structure.
 
 Then update TEST_REPORT.md and PROGRESS.md with what actually changed and what was tested.
 
+## Bedrock Edition
+
+- `bedrock/` is **generated**: never edit it by hand. Change `tools/bedrock/*.py` or the shader/settings, then
+  run `xvfb-run -a python3 tools/bedrock/build_bedrock.py`, which also runs `validate_bedrock.py` and refuses to
+  package on any error.
+- Keep every vanilla Vibrant Visuals config path and identifier overridden. The list is
+  `tests/bedrock/vanilla_vv_identifiers.json`, which holds names only. Never copy Mojang values into the repo.
+- All lighting files must share `orbital_offset_degrees`, and all colour-grading files the tone-mapping
+  operator. The validator enforces both.
+- Texture sets: Bedrock normals are DirectX (Y-down) with Z in blue; MERS = metal, emissive, roughness,
+  subsurface.
+
 ## Where things live
 
 | Topic | File |

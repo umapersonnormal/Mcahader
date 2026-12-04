@@ -1,0 +1,37 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:local_light_settings": {
+    "minecraft:torch": {
+      "light_color": "#FFB16E",
+      "light_type": "point_light"
+    },
+    "minecraft:lantern": {
+      "light_color": "#FFB16E",
+      "light_type": "point_light"
+    },
+    "minecraft:candle": {
+      "light_color": "#FFB16E",
+      "light_type": "point_light"
+    },
+    "minecraft:glowstone": {
+      "light_color": "#FFB16E",
+      "light_type": "static_light"
+    },
+    "minecraft:lit_pumpkin": {
+      "light_color": "#FFB16E",
+      "light_type": "static_light"
+    },
+    "minecraft:lit_redstone_lamp": {
+      "light_color": "#FFB16E",
+      "light_type": "static_light"
+    },
+    "minecraft:campfire": {
+      "light_color": "#FFB16E",
+      "light_type": "static_light"
+    },
+    "minecraft:shroomlight": {
+      "light_color": "#FFB16E",
+      "light_type": "static_light"
+    }
+  }
+}

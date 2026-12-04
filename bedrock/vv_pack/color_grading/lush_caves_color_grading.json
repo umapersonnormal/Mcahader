@@ -1,0 +1,45 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:color_grading_settings": {
+    "description": {
+      "identifier": "minecraft:lush_caves_color_grading"
+    },
+    "color_grading": {
+      "midtones": {
+        "contrast": [
+          1.04,
+          1.04,
+          1.04
+        ],
+        "gain": [
+          0.99,
+          1.02,
+          0.99
+        ],
+        "gamma": [
+          2.2,
+          2.2,
+          2.2
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "saturation": [
+          1.08,
+          1.08,
+          1.08
+        ]
+      },
+      "temperature": {
+        "enabled": true,
+        "temperature": 6400.0,
+        "type": "white_balance"
+      }
+    },
+    "tone_mapping": {
+      "operator": "aces"
+    }
+  }
+}

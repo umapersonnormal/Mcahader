@@ -1,0 +1,92 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "minecraft:fog_default"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.9,
+        "fog_end": 1.0,
+        "fog_color": "#B4CCEB",
+        "render_distance_type": "render"
+      },
+      "weather": {
+        "fog_start": 0.25,
+        "fog_end": 0.75,
+        "fog_color": "#7D8590",
+        "render_distance_type": "render"
+      },
+      "water": {
+        "fog_start": 0.0,
+        "fog_end": 48.0,
+        "fog_color": "#1F6A80",
+        "render_distance_type": "fixed"
+      },
+      "lava": {
+        "fog_start": 0.0,
+        "fog_end": 0.6,
+        "fog_color": "#A82E06",
+        "render_distance_type": "fixed"
+      },
+      "lava_resistance": {
+        "fog_start": 2.0,
+        "fog_end": 4.5,
+        "fog_color": "#A82E06",
+        "render_distance_type": "fixed"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.04,
+          "zero_density_height": 260.0,
+          "max_density_height": 63.0
+        },
+        "weather": {
+          "max_density": 0.12,
+          "zero_density_height": 260.0,
+          "max_density_height": 63.0
+        },
+        "water": {
+          "max_density": 0.3,
+          "uniform": true
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.05,
+            0.055,
+            0.065
+          ],
+          "absorption": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "water": {
+          "scattering": [
+            0.0108,
+            0.036,
+            0.0432
+          ],
+          "absorption": [
+            0.36,
+            0.07,
+            0.045
+          ]
+        }
+      },
+      "henyey_greenstein_g": {
+        "air": {
+          "henyey_greenstein_g": 0.76
+        },
+        "water": {
+          "henyey_greenstein_g": 0.66
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:lighting_settings": {
+    "description": {
+      "identifier": "minecraft:end_lighting"
+    },
+    "directional_lights": {
+      "orbital": {
+        "sun": {
+          "illuminance": 10.0,
+          "color": [
+            178,
+            150,
+            255
+          ]
+        },
+        "moon": {
+          "illuminance": 10.0,
+          "color": [
+            178,
+            150,
+            255
+          ]
+        },
+        "orbital_offset_degrees": 20.0
+      },
+      "flash": {
+        "illuminance": 6.0,
+        "color": [
+          196,
+          150,
+          255
+        ]
+      }
+    },
+    "emissive": {
+      "desaturation": 0.05
+    },
+    "ambient": {
+      "illuminance": 0.35,
+      "color": "#B9A6FF"
+    },
+    "sky": {
+      "intensity": 0.5
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:color_grading_settings": {
+    "description": {
+      "identifier": "minecraft:hot_color_grading"
+    },
+    "color_grading": {
+      "midtones": {
+        "contrast": [
+          1.06,
+          1.06,
+          1.06
+        ],
+        "gain": [
+          1.02,
+          1.0,
+          0.97
+        ],
+        "gamma": [
+          2.2,
+          2.2,
+          2.2
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "saturation": [
+          1.03,
+          1.03,
+          1.03
+        ]
+      },
+      "temperature": {
+        "enabled": true,
+        "temperature": 6000.0,
+        "type": "white_balance"
+      }
+    },
+    "tone_mapping": {
+      "operator": "aces"
+    }
+  }
+}

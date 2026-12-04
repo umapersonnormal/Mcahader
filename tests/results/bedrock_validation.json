@@ -1,0 +1,14 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "keyframes": 1694,
+    "vv_json_files": 51,
+    "vanilla_configs_overridden": 47,
+    "biome_references_covered": 40,
+    "tone_mapping": [
+      "aces"
+    ],
+    "texture_sets": 84
+  }
+}

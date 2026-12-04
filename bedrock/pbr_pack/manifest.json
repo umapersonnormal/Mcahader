@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Aurora Realism - PBR Textures",
+    "description": "Original PBR texture sets (MERS + normal) for Vibrant Visuals",
+    "uuid": "509380ac-920e-50e0-a923-b4ce382391ef",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "Texture sets converted from the Aurora Realism LabPBR pack",
+      "type": "resources",
+      "uuid": "546d13cd-ca36-5d2e-aaae-a885d111b048",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ],
+  "metadata": {
+    "authors": [
+      "Aurora Realism contributors"
+    ],
+    "license": "MIT (JSON/code), CC BY 4.0 (textures)"
+  }
+}

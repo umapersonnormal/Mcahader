@@ -1,0 +1,23 @@
+{
+  "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+  "tilt_deg": 20.0,
+  "samples": 193,
+  "noon_sun_rgb": [
+    16.9804,
+    15.723,
+    13.7806
+  ],
+  "noon_sun_bedrock_lux": 95.1,
+  "midnight_moon_bedrock_lux": 0.2439,
+  "sunset_sun_rgb255": [
+    255,
+    72,
+    8
+  ],
+  "noon_zenith_rgb255": [
+    43,
+    94,
+    255
+  ],
+  "keyframes_per_track": 65
+}

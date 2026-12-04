@@ -50,6 +50,18 @@ for the whole pack.
 | LabPBR 1.3: `format=lab-pbr/1.3`, DirectX normals + AO + height, smoothness/F0/metals/porosity/SSS/emission | ✅ validated |
 | pack.mcmeta format 75, pack.png, CC BY 4.0 | ✅ (in-game acceptance pending) |
 
+## Bedrock Edition (Vibrant Visuals)
+
+| Area | Status | Notes |
+|---|---|---|
+| GLSL shaderpack on Bedrock | ⏳ not possible | Bedrock only loads Mojang's compiled materials; injectors are unofficial and were not used |
+| Sun/moon/sky keyframes computed by running Aurora's atmosphere GLSL | ✅ | 193 samples, 65 keyframes per track |
+| 47 vanilla VV configs overridden (lighting, atmospherics, colour grading, water) with per-climate variations | ✅ static | |
+| Fog (water and weather volumetrics, HG g), local light colours (3000 K), soft shadows, PBR fallback | ✅ static | 49 vanilla biome fogs keep their own *air* volumetrics |
+| Nether / End lighting and atmosphere | 🧪 | undocumented engine behaviour; needs in-game tuning |
+| 84 texture sets (MERS + DirectX normal) converted from the LabPBR pack | ✅ static | grass side not converted; F0, AO channel and POM have no Bedrock equivalent |
+| `.mcpack` ×2 + `.mcaddon` | ✅ | in-game import PENDING |
+
 ## Tooling and documentation
 
 | Item | Status |
@@ -58,6 +70,7 @@ for the whole pack.
 | `tests/offline_render.py`: 12 scenes | ✅ |
 | `tools/validate_resourcepack.py`, `tools/gen_textures.py`, `tools/gen_noise.py`, `tools/gen_lang.py` | ✅ |
 | `tools/build.py`: both zips with structure verification | ✅ |
+| `tools/bedrock/*`: converter, sky bake, VV generator, validator, `.mcpack`/`.mcaddon` builder | ✅ |
 | README, CLAUDE, IMPLEMENTATION_PLAN, PROGRESS, TEST_REPORT, REFERENCES, documentation/* | ✅ |
 
 ## Next steps

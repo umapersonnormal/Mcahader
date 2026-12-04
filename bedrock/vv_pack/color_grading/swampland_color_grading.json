@@ -1,0 +1,45 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:color_grading_settings": {
+    "description": {
+      "identifier": "minecraft:swampland_color_grading"
+    },
+    "color_grading": {
+      "midtones": {
+        "contrast": [
+          1.02,
+          1.02,
+          1.02
+        ],
+        "gain": [
+          0.99,
+          1.01,
+          0.97
+        ],
+        "gamma": [
+          2.2,
+          2.2,
+          2.2
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "saturation": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      "temperature": {
+        "enabled": true,
+        "temperature": 6400.0,
+        "type": "white_balance"
+      }
+    },
+    "tone_mapping": {
+      "operator": "aces"
+    }
+  }
+}
