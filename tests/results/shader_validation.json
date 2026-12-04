@@ -1,0 +1,2214 @@
+{
+  "configs": {
+    "defaults": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "profile_LOW": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "profile_MEDIUM": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "profile_HIGH": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "profile_ULTRA": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "all_on": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "all_off": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "debug_1": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "debug_2": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "debug_5": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "debug_7": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "tonemap_1": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "tonemap_2": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "tonemap_3": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    },
+    "clouds_planar": {
+      "composite": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite1": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite2": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite3": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite4": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "composite5": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "deferred": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "final": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_armor_glint": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_basic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_beaconbeam": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_block_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_clouds": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_damagedblock": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_entities_translucent": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_hand_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skybasic": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_skytextured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_spidereyes": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_terrain": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_textured_lit": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_water": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "gbuffers_weather": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "prepare": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      },
+      "shadow": {
+        "glslang_vert": true,
+        "glslang_frag": true,
+        "mesa_link": true
+      }
+    }
+  },
+  "mesa_renderer": "llvmpipe (LLVM 20.1.2, 256 bits) / 4.6 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.5",
+  "errors": [],
+  "warnings": [],
+  "checks_total": 1305,
+  "checks_failed": 0
+}

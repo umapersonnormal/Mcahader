@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "description": "Aurora Realism PBR — original LabPBR 1.3 materials",
+    "min_format": [75, 0],
+    "max_format": [75, 0],
+    "pack_format": 75
+  }
+}
